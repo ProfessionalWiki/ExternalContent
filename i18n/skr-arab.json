@@ -1,0 +1,19 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"external-content-desc": "ٻاہرلا مواد شامل کرݨ ݙیندے، جیویں markdown فائلاں، اپݨے وکی ورقیاں وچ",
+	"external-content-fetch-failed": "فائل کائنی مل سڳی",
+	"external-content-domain-not-allowed": "ایں ڈومین توں فائلاں شامل کرݨ دی اجازت کائنی",
+	"external-content-extension-not-allowed": "ایں توسیع آلیاں فائلاں شامل کرݨ دی اجازت کائنی",
+	"external-content-url-missing-host": "URL وچ میزبان غائب ہے",
+	"external-content-url-missing-path": "URL وچ فائل رستہ غائب ہے",
+	"external-content-url-not-bitbucket": "درست Bitbucket URL کائنی",
+	"external-content-url-missing-repository": "URL وچ ذخیرہ ناں غائب ہے",
+	"external-content-tracking-category": "ٻاہرلے مواد آلے ورقے",
+	"external-content-tracking-category-desc": "ایہ ورقہ ٻاہرلا مواد شامل کریندے",
+	"external-content-broken-tracking-category": "خراب ٻاہرلے مواد آلے ورقے",
+	"external-content-broken-tracking-category-desc": "ایہ ورقہ ٻاہرلا مواد شامل کرݨ وچ ناکام تھیا"
+}
